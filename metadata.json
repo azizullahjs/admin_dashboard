@@ -1,0 +1,6 @@
+{
+  "name": "Admin Dashboard",
+  "description": "A modern, highly polished SaaS admin dashboard featuring user analytics, settings, profile controls, and interactive chart visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
